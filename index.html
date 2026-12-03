@@ -2,267 +2,111 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Dennis Muriithi | Cybersecurity Student &amp; Developer</title>
-  <meta name="description" content="Portfolio of Dennis Muriithi, a junior cybersecurity student and software developer focused on defensive security, networking, Linux and web development.">
-  <meta name="author" content="Dennis Muriithi">
-  <meta property="og:title" content="Dennis Muriithi | Cybersecurity Student & Developer">
-  <meta property="og:description" content="Defensive security, networking, Linux and full-stack web development.">
-  <meta property="og:type" content="website">
-  <meta name="theme-color" content="#0b1120">
-
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dennis — Developer</title>
+  <meta name="description" content="Dennis is a developer building clean, fast, accessible websites.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-  <!-- NAVIGATION -->
   <header class="site-header">
-    <nav class="nav container">
-      <a href="#home" class="logo">Dennis<span>.</span></a>
-      <button class="nav-toggle" aria-label="Open menu" aria-expanded="false">
-        <i class="fa-solid fa-bars"></i>
-      </button>
-      <ul class="nav-links">
-        <li><a href="#about">About</a></li>
-        <li><a href="#skills">Skills</a></li>
-        <li><a href="#projects">Projects</a></li>
-        <li><a href="#journey">Journey</a></li>
-        <li><a href="#learning">Learning</a></li>
-        <li><a href="#contact" class="nav-cta">Hire me</a></li>
-      </ul>
+    <a class="logo" href="#top">dennis<span>.</span></a>
+    <nav class="nav">
+      <a href="#work">Work</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
     </nav>
   </header>
 
-  <main>
-    <!-- HERO -->
-    <section id="home" class="hero container">
+  <main id="top">
+
+    <section class="hero">
       <div class="hero-text">
-        <span class="badge"><i class="fa-solid fa-circle"></i> Open to internships &amp; junior roles</span>
-        <h1>Hi, I'm <span class="grad">Dennis Muriithi</span></h1>
-        <h2 class="typing-line"><span id="typing"></span><span class="cursor">|</span></h2>
-        <p class="lead">
-          I'm a junior cybersecurity student and software developer who cares about
-          defensive security, networking and building things that work. I learn by
-          doing: labs, projects and teaching others.
-        </p>
-        <div class="hero-actions">
-          <a href="#projects" class="btn btn-primary">View my work</a>
-          <a href="#contact" class="btn btn-outline">Contact me</a>
-          <!-- Put your CV PDF in a "cv" folder with this exact name -->
-          <a href="cv/Dennis-Muriithi-CV.pdf" class="btn btn-ghost" download><i class="fa-solid fa-download"></i> CV</a>
-        </div>
-        <div class="social-links">
-          <a href="https://github.com/Mariz-del" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
-          <!-- Replace with your real LinkedIn URL (no spaces) -->
-          <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-NAME" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
-          <a href="https://wa.me/254796115770?text=Hi%20Dennis%2C%20I%20saw%20your%20portfolio" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
-          <a href="mailto:sherquidemariz@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+        <p class="eyebrow">Full-stack developer</p>
+        <h1>I build clean,<br>fast websites<br>with <span class="gradient">purpose.</span></h1>
+        <p class="lede">I'm Dennis. I design and build accessible interfaces, solid back ends, and the small details that make a product feel right.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="#work">View work</a>
+          <a class="btn" href="#contact">Get in touch</a>
         </div>
       </div>
-      <div class="hero-image">
-        <div class="photo-frame">
-          <img src="assets/dennis.webp" alt="Portrait of Dennis Muriithi" width="360" height="360">
-        </div>
+      <div class="hero-media">
+        <img src="assets/dennis.webp" alt="Dennis" width="560" height="420">
       </div>
     </section>
 
-    <!-- STATS -->
-    <section class="stats container reveal">
-      <div class="stat"><strong>2</strong><span>Cybersecurity programs</span></div>
-      <div class="stat"><strong>2</strong><span>Real-world projects</span></div>
-      <div class="stat"><strong>1</strong><span>Tech community founded</span></div>
-      <div class="stat"><strong>100%</strong><span>Linux daily driver</span></div>
-    </section>
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span>Available for freelance</span><span class="dot">/</span>
+        <span>JavaScript</span><span class="dot">/</span>
+        <span>TypeScript</span><span class="dot">/</span>
+        <span>React</span><span class="dot">/</span>
+        <span>Node.js</span><span class="dot">/</span>
+        <span>UI Design</span><span class="dot">/</span>
+        <span>Open Source</span><span class="dot">/</span>
+      </div>
+    </div>
 
-    <!-- ABOUT -->
-    <section id="about" class="container section reveal">
-      <p class="eyebrow">About me</p>
-      <h2 class="section-title">Security-minded developer</h2>
-      <div class="about-grid">
-        <div>
-          <p>
-            I'm a junior cybersecurity student and software developer passionate about
-            defensive security, low-level programming and network diagnostics. I balance
-            hands-on systems configuration and ethical hacking labs with full-stack web development.
-          </p>
-          <p>
-            Beyond my studies, I founded and coordinate a local tech community at
-            <strong>JOOUST</strong>, where I lead workshops on foundational computing and digital literacy.
-          </p>
-          <p>
-            Why security? Many people build new technology, but few think about the
-            security side. Patches take too long, vulnerable systems get exploited and
-            users' data pays the price. I want to be one of the people who helps close that gap.
-          </p>
-        </div>
-        <ul class="highlights">
-          <li><i class="fa-solid fa-shield-halved"></i><div><strong>Defensive security</strong><span>Network defense, threat analysis, hardening</span></div></li>
-          <li><i class="fa-solid fa-code"></i><div><strong>Full-stack development</strong><span>HTML, CSS, JavaScript, Python, payment APIs</span></div></li>
-          <li><i class="fa-solid fa-users"></i><div><strong>Community leader</strong><span>Teaching workshops at JOOUST</span></div></li>
-        </ul>
+    <section class="section" id="work">
+      <div class="section-head">
+        <p class="eyebrow">Selected work</p>
+        <h2>Things I've built.</h2>
+      </div>
+      <div class="work-grid">
+        <a class="card" href="#">
+          <span class="card-index">01</span>
+          <h3>Nebula Dashboard</h3>
+          <p>Real-time analytics dashboard with role-based access and dark mode.</p>
+          <span class="card-more">View project &rarr;</span>
+        </a>
+        <a class="card" href="#">
+          <span class="card-index">02</span>
+          <h3>Pulse API</h3>
+          <p>REST API for a fitness platform, built with Node.js and PostgreSQL.</p>
+          <span class="card-more">View project &rarr;</span>
+        </a>
+        <a class="card" href="#">
+          <span class="card-index">03</span>
+          <h3>Mono Store</h3>
+          <p>Minimal storefront with cart, checkout, and Stripe payments.</p>
+          <span class="card-more">View project &rarr;</span>
+        </a>
       </div>
     </section>
 
-    <!-- SKILLS -->
-    <section id="skills" class="container section reveal">
-      <p class="eyebrow">Skills</p>
-      <h2 class="section-title">What I work with</h2>
-      <div class="skills-grid">
-        <div class="skill-card">
-          <h3><i class="fa-solid fa-lock"></i> Security</h3>
-          <div class="tags"><span>Network defense</span><span>Ethical hacking labs</span><span>Threat analysis</span><span>Vulnerability awareness</span></div>
-        </div>
-        <div class="skill-card">
-          <h3><i class="fa-solid fa-network-wired"></i> Networking</h3>
-          <div class="tags"><span>Routing &amp; switching</span><span>TCP/IP</span><span>Cisco curriculum</span><span>Network diagnostics</span></div>
-        </div>
-        <div class="skill-card">
-          <h3><i class="fa-brands fa-linux"></i> Linux &amp; tools</h3>
-          <div class="tags"><span>Linux (daily driver)</span><span>Bash / terminal</span><span>Git &amp; GitHub</span><span>VS Code</span></div>
-        </div>
-        <div class="skill-card">
-          <h3><i class="fa-solid fa-laptop-code"></i> Development</h3>
-          <div class="tags"><span>HTML &amp; CSS</span><span>JavaScript</span><span>Python</span><span>M-Pesa Daraja API</span></div>
-        </div>
-        <div class="skill-card learning-card">
-          <h3><i class="fa-solid fa-seedling"></i> Currently learning</h3>
-          <div class="tags"><span>Rust</span><span>React</span></div>
-        </div>
+    <section class="section" id="about">
+      <div class="section-head">
+        <p class="eyebrow">About</p>
+        <h2>Quiet work, loud results.</h2>
+      </div>
+      <div class="about-body">
+        <p>I'm a developer who cares about the craft: readable code, fast load times, and interfaces that get out of the way. Most of my work lives on the web, from small marketing sites to full-stack applications.</p>
+        <p>When I'm not shipping, I'm reading about design systems, breaking my own projects, and rebuilding them better.</p>
       </div>
     </section>
 
-    <!-- PROJECTS -->
-    <section id="projects" class="container section reveal">
-      <p class="eyebrow">Projects</p>
-      <h2 class="section-title">Things I've built</h2>
-      <div class="projects-grid">
-
-        <article class="project-card">
-          <div class="project-icon"><i class="fa-solid fa-mobile-screen-button"></i></div>
-          <h3>M-Pesa Prompt Machine</h3>
-          <p class="problem"><strong>Problem:</strong> Businesses need a reliable way to request and confirm mobile payments.</p>
-          <p><strong>What I built:</strong> An M-Pesa Express (STK Push) checkout service with Base64-encoded timestamp authentication, encrypted HTTPS callback handling and automated transaction status reconciliation.</p>
-          <div class="tags"><span>Python</span><span>Daraja API</span><span>HTTPS</span><span>Payments</span></div>
-          <div class="project-links">
-            <!-- Replace # with the real repo link -->
-            <a href="https://github.com/Mariz-del" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> Code</a>
-          </div>
-        </article>
-
-        <article class="project-card">
-          <div class="project-icon"><i class="fa-solid fa-store"></i></div>
-          <h3>Smart Business Ordering Website</h3>
-          <p class="problem"><strong>Problem:</strong> Customers don't know how long their order will take, and owners can't predict busy periods.</p>
-          <p><strong>What I built:</strong> A website that takes customer orders, records them and shows customers their expected wait until delivery. It also tracks order patterns to predict busy times and alerts the shop owner.</p>
-          <div class="tags"><span>Web app</span><span>Order tracking</span><span>Analytics</span></div>
-          <div class="project-links">
-            <a href="https://github.com/Mariz-del" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> Code</a>
-            <!-- Add a live demo link when it's deployed:
-            <a href="LIVE-URL" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square"></i> Live demo</a> -->
-          </div>
-        </article>
-
-        <article class="project-card project-soon">
-          <div class="project-icon"><i class="fa-solid fa-flask"></i></div>
-          <h3>More on the way</h3>
-          <p>I'm adding security lab write-ups and new builds as I learn. Follow my GitHub to see what's next.</p>
-          <div class="project-links">
-            <a href="https://github.com/Mariz-del" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> Follow on GitHub</a>
-          </div>
-        </article>
-      </div>
-    </section>
-
-    <!-- JOURNEY -->
-    <section id="journey" class="container section reveal">
-      <p class="eyebrow">Journey</p>
-      <h2 class="section-title">Education &amp; experience</h2>
-      <div class="timeline">
-        <div class="timeline-item">
-          <span class="dot"></span>
-          <h3>Cybersecurity &amp; Networking Studies</h3>
-          <p class="meta">Junior Cybersecurity Student · Cisco Networking Academy</p>
-          <p>Network defense, ethical hacking and core routing/switching protocols through hands-on technical coursework.</p>
-        </div>
-        <div class="timeline-item">
-          <span class="dot"></span>
-          <h3>Advanced Technical Training</h3>
-          <p class="meta">Ongoza Cyber Hub · Cohort Two</p>
-          <p>Specialized cybersecurity training, practical threat analysis and collaborative defense exercises.</p>
-        </div>
-        <div class="timeline-item">
-          <span class="dot"></span>
-          <h3>Founder &amp; Coordinator, Tech Community</h3>
-          <p class="meta">JOOUST</p>
-          <p>Founded and lead a local tech community, running workshops that teach foundational computing mechanics and digital literacy.</p>
-        </div>
-      </div>
-    </section>
-
-    <!-- LEARNING + LINUX -->
-    <section id="learning" class="container section reveal">
-      <p class="eyebrow">Always learning</p>
-      <h2 class="section-title">Learning &amp; Linux</h2>
-      <div class="two-col">
-        <div class="card">
-          <h3><i class="fa-solid fa-book-open"></i> Rust &amp; React</h3>
-          <p>Technology moves fast and the field gets more competitive every day, so I keep learning.
-            I'm picking up Rust for safe systems programming and React for modern interfaces.
-            <a href="https://www.w3schools.com" target="_blank" rel="noopener">W3Schools</a> is one of my learning resources.</p>
-        </div>
-        <div class="card" id="linux">
-          <h3><i class="fa-brands fa-linux"></i> Why Linux</h3>
-          <p>As a security aspirant you must know your tools and where to find them. Linux became my
-            favourite OS because it has everything I need, and its terminal-first approach teaches you a lot.
-            It isn't beginner-friendly, but that's what makes you stronger.</p>
-        </div>
-      </div>
-      <div class="terminal" aria-hidden="true">
-        <div class="terminal-bar"><span></span><span></span><span></span></div>
-        <pre><span class="prompt">$</span> whoami
-dennis — cybersecurity student &amp; developer
-<span class="prompt">$</span> cat goals.txt
-- defend systems, not just build them
-- learn Rust, React, and keep shipping
-- help others get started in tech</pre>
-      </div>
-    </section>
-
-    <!-- CONTACT -->
-    <section id="contact" class="container section reveal">
+    <section class="section contact" id="contact">
       <p class="eyebrow">Contact</p>
-      <h2 class="section-title">Let's work together</h2>
-      <p class="section-sub">Looking for an intern, junior developer or security trainee? Send me a message.</p>
-      <div class="contact-grid">
-        <form id="contact-form" class="contact-form">
-          <label>Your name<input type="text" name="name" required autocomplete="name"></label>
-          <label>Your email<input type="email" name="email" required autocomplete="email"></label>
-          <label>Message<textarea name="message" rows="5" required></textarea></label>
-          <button type="submit" class="btn btn-primary">Send message</button>
-          <p class="form-note">This opens your email app with the message ready to send.</p>
-        </form>
-        <div class="contact-info">
-          <a href="mailto:sherquidemariz@gmail.com"><i class="fa-solid fa-envelope"></i> sherquidemariz@gmail.com</a>
-          <a href="https://wa.me/254796115770" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i> +254 796 115 770</a>
-          <a href="https://github.com/Mariz-del" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> github.com/Mariz-del</a>
-          <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-NAME" target="_blank" rel="noopener"><i class="fa-brands fa-linkedin"></i> LinkedIn</a>
-        </div>
+      <h2>Have a project in mind?</h2>
+      <p class="lede">Tell me what you're building. I'll reply within a day.</p>
+      <a class="email" href="mailto:hello@dennis.dev">hello@dennis.dev</a>
+      <div class="socials">
+        <a href="#" target="_blank" rel="noopener">GitHub</a>
+        <a href="#" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="#" target="_blank" rel="noopener">X</a>
       </div>
     </section>
+
   </main>
 
-  <footer class="footer">
-    <div class="container">
-      <p>&copy; <span id="year">2026</span> Dennis Muriithi. All rights reserved.</p>
-      <p>Built with HTML, CSS and JavaScript.</p>
-    </div>
+  <footer class="site-footer">
+    <p>&copy; <span id="year">2025</span> Dennis</p>
+    <p>Built with HTML, CSS and JavaScript</p>
   </footer>
 
-  <button id="to-top" class="to-top" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></button>
-  <script src="script.js"></script>
+  <script src="script.js" defer></script>
 </body>
 </html>
