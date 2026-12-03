@@ -1,0 +1,4 @@
+vercel-recovery-codes*
+.env
+.env.*
+node_modules/
